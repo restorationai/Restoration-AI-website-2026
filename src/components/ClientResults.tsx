@@ -1,16 +1,16 @@
 "use client";
 
 import React, { useEffect, useState } from 'react';
-import { X } from 'lucide-react';
+import { X, CalendarDays } from 'lucide-react';
 
-type Shot = { src: string; w: number; h: number; alt: string; caption: React.ReactNode };
+type Shot = { src: string; w: number; h: number; alt: string; caption: React.ReactNode; date?: string };
 
 const ranks: Shot[] = [
-  { src: '/results/ranks/sioux-falls-water.webp', w: 1200, h: 892, alt: 'Rank map: water damage restoration, 100 percent of the area in the top 3', caption: <>Water damage restoration: <b>100%</b> of the area in the top 3</> },
-  { src: '/results/ranks/corona.webp', w: 1200, h: 926, alt: 'Rank map: emergency plumbing, up 42 points since Aug 27', caption: <>Emergency plumbing: <b>up 42 points</b> since Aug 27</> },
-  { src: '/results/ranks/austin-roofing.webp', w: 1200, h: 892, alt: 'Rank map: roofing repair, 94 percent of the area in the top 3', caption: <>Roofing repair: <b>94%</b> in the top 3</> },
-  { src: '/results/ranks/american-fork.webp', w: 1200, h: 879, alt: 'Rank map: water damage repair, 78 percent of the area in the top 3', caption: <>Water damage repair: <b>78%</b> in the top 3</> },
-  { src: '/results/ranks/sioux-falls-fire.webp', w: 1200, h: 892, alt: 'Rank map: fire damage restoration, 100 percent of the area in the top 3', caption: <>Fire damage restoration: <b>100%</b> in the top 3</> },
+  { src: '/results/ranks/sioux-falls-water.webp', w: 1200, h: 892, alt: 'Rank map: water damage restoration, 100 percent of the area in the top 3, scanned October 1, 2026', caption: <>Water damage restoration: <b>100%</b> of the area in the top 3</>, date: 'Oct 1, 2026' },
+  { src: '/results/ranks/corona.webp', w: 1200, h: 926, alt: 'Rank map: emergency plumbing, up 42 points in 5 weeks, from August 27 to October 2, 2026', caption: <>Emergency plumbing: <b>up 42 points in just 5 weeks</b> (Aug 27 to Oct 2)</>, date: 'Oct 2, 2026' },
+  { src: '/results/ranks/austin-roofing.webp', w: 1200, h: 892, alt: 'Rank map: roofing repair, 94 percent of the area in the top 3, scanned October 2, 2026', caption: <>Roofing repair: <b>94%</b> in the top 3</>, date: 'Oct 2, 2026' },
+  { src: '/results/ranks/american-fork.webp', w: 1200, h: 879, alt: 'Rank map: water damage repair, 78 percent of the area in the top 3, scanned October 1, 2026', caption: <>Water damage repair: <b>78%</b> in the top 3</>, date: 'Oct 1, 2026' },
+  { src: '/results/ranks/sioux-falls-fire.webp', w: 1200, h: 892, alt: 'Rank map: fire damage restoration, 100 percent of the area in the top 3, scanned October 2, 2026', caption: <>Fire damage restoration: <b>100%</b> in the top 3</>, date: 'Oct 2, 2026' },
 ];
 
 const wins: Shot[] = [
@@ -30,6 +30,12 @@ function Card({ shot, onOpen, className = '' }: { shot: Shot; onOpen: (s: Shot) 
       </button>
       <figcaption className="px-4 py-3 text-[13.5px] text-slate-600 font-medium leading-snug border-t border-slate-100 [&_b]:text-slate-900 [&_b]:font-extrabold">
         {shot.caption}
+        {shot.date && (
+          <span className="mt-1.5 flex items-center gap-1.5 text-[12px] font-semibold text-slate-500">
+            <CalendarDays size={13} className="text-blue-600" />
+            Scanned {shot.date}
+          </span>
+        )}
       </figcaption>
     </figure>
   );
