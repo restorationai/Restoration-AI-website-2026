@@ -86,7 +86,7 @@ export default function ClientResults() {
         </div>
 
         <div className="flex justify-center gap-3 flex-wrap mt-6">
-          {[['Zero', 'contracts'], ['94%', 'client retention to date'], ['Cancel', 'anytime']].map(([a, b]) => (
+          {[['Zero', 'contracts'], ['89%', 'client retention to date'], ['Cancel', 'anytime']].map(([a, b]) => (
             <div key={b} className="bg-white border border-slate-200 rounded-full px-4 py-2 text-[14px] text-slate-600 font-medium shadow-sm">
               <b className="text-slate-900 font-extrabold">{a}</b> {b}
             </div>
