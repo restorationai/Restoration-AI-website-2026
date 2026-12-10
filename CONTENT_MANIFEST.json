@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "1.0",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-10",
     "description": "Content strategy manifest for restorationai.io — three linked tables: topical map (SEO strategy), production pipeline (workflow), and author vault (EEAT).",
     "id_prefixes": {
       "topic": "RAI-###  (Topical Map primary key)",
@@ -1070,6 +1070,101 @@
       "keyword_difficulty": 25,
       "cpc": 123.52,
       "data_source": "dataforseo"
+    },
+    {
+      "topic_id": "RAI-059",
+      "primary_keyword": "roofing marketing",
+      "unique_take": "Storm season is when roofing marketing pays off or burns cash: the roofer who answers the hail-day call surge in seconds wins the job, so the phone line is part of the marketing budget, not an afterthought.",
+      "target_audience": "Restoration Business Owners",
+      "intent": "Commercial Investigation",
+      "h2_questions": [
+        "What is roofing marketing and what actually works in 2026?",
+        "How much should a roofing company spend on marketing?",
+        "Which roofing marketing channels bring the best leads?",
+        "Why do roofing marketing leads go cold after storms?",
+        "How do you track roofing marketing ROI?"
+      ],
+      "parent_pillar_id": "RAI-015",
+      "search_volume": 590,
+      "keyword_difficulty": 6,
+      "cpc": 45.74,
+      "data_source": "dataforseo"
+    },
+    {
+      "topic_id": "RAI-060",
+      "primary_keyword": "hvac marketing",
+      "unique_take": "HVAC demand spikes on the hottest and coldest days, so HVAC marketing only works if the shop can answer the no-heat and no-AC calls it pays to generate, including nights and weekends.",
+      "target_audience": "Restoration Business Owners",
+      "intent": "Commercial Investigation",
+      "h2_questions": [
+        "What is HVAC marketing and which channels work best?",
+        "How much should an HVAC company spend on marketing?",
+        "How do HVAC companies get more customers in the off-season?",
+        "Why do HVAC marketing leads get lost?",
+        "How do you measure HVAC marketing ROI?"
+      ],
+      "parent_pillar_id": "RAI-015",
+      "search_volume": 480,
+      "keyword_difficulty": 4,
+      "cpc": 37.16,
+      "data_source": "dataforseo"
+    },
+    {
+      "topic_id": "RAI-061",
+      "primary_keyword": "plumbing marketing",
+      "unique_take": "Most plumbing jobs are urgent and go to whoever answers first, so plumbing marketing spend is wasted unless every call, including the 2 a.m. burst pipe, gets answered and booked.",
+      "target_audience": "Restoration Business Owners",
+      "intent": "Commercial Investigation",
+      "h2_questions": [
+        "What is plumbing marketing and what works best?",
+        "How much should a plumbing company spend on marketing?",
+        "Which plumbing marketing channels bring emergency calls?",
+        "Why do plumbing marketing leads go to competitors?",
+        "How do you track plumbing marketing ROI?"
+      ],
+      "parent_pillar_id": "RAI-015",
+      "search_volume": 480,
+      "keyword_difficulty": 18,
+      "cpc": 43.79,
+      "data_source": "dataforseo"
+    },
+    {
+      "topic_id": "RAI-062",
+      "primary_keyword": "electrical contractor software",
+      "unique_take": "Electrical contractor software handles estimates, jobs, and invoices well, but none of it books the job if the phone rings out, so the intake layer in front of the software matters as much as the software.",
+      "target_audience": "Restoration Business Owners",
+      "intent": "Commercial Investigation",
+      "h2_questions": [
+        "What is electrical contractor software?",
+        "What features should electrical contractor software have?",
+        "How much does electrical contractor software cost?",
+        "What is the best software for a small electrical contractor?",
+        "How does an AI receptionist connect to electrical contractor software?"
+      ],
+      "parent_pillar_id": "RAI-001",
+      "search_volume": 260,
+      "keyword_difficulty": 17,
+      "cpc": 136.47,
+      "data_source": "dataforseo"
+    },
+    {
+      "topic_id": "RAI-063",
+      "primary_keyword": "plumbing crm",
+      "unique_take": "A plumbing CRM is only as good as the data going into it, and the biggest leak is calls that never become a record, so pairing the CRM with 24/7 call capture is where the ROI shows up.",
+      "target_audience": "Restoration Business Owners",
+      "intent": "Commercial Investigation",
+      "h2_questions": [
+        "What is a plumbing CRM?",
+        "What features should a plumbing CRM have?",
+        "How much does a plumbing CRM cost?",
+        "What is the best CRM for a small plumbing business?",
+        "How does an AI receptionist feed a plumbing CRM?"
+      ],
+      "parent_pillar_id": "RAI-001",
+      "search_volume": 140,
+      "keyword_difficulty": 8,
+      "cpc": 105.15,
+      "data_source": "dataforseo"
     }
   ],
   "production_pipeline": [
@@ -1580,9 +1675,50 @@
     {
       "topic_id": "RAI-058",
       "author_id": "AUTH-001",
-      "automation_status": "Ready",
+      "automation_status": "Published",
       "slug": "/blog/hvac-software",
       "video_prompt": "Data flow (45s): no-heat call at night, AI triages, creates job in HVAC software, on-call tech notified. CTA: Book a Strategy Call.",
+      "sanity_id": null,
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "topic_id": "RAI-059",
+      "author_id": "AUTH-001",
+      "automation_status": "Ready",
+      "slug": "/blog/roofing-marketing",
+      "video_prompt": "Storm surge (45s): hail hits, phones flood, AI answers every roofing call and books inspections. CTA: Book a Strategy Call.",
+      "sanity_id": null
+    },
+    {
+      "topic_id": "RAI-060",
+      "author_id": "AUTH-001",
+      "automation_status": "Ready",
+      "slug": "/blog/hvac-marketing",
+      "video_prompt": "Heat wave (45s): ads drive calls, AI answers overflow, books tune-ups and emergency repairs. CTA: Book a Strategy Call.",
+      "sanity_id": null
+    },
+    {
+      "topic_id": "RAI-061",
+      "author_id": "AUTH-001",
+      "automation_status": "Ready",
+      "slug": "/blog/plumbing-marketing",
+      "video_prompt": "Burst pipe (45s): homeowner searches, calls the plumber, AI answers and dispatches the on-call tech. CTA: Book a Strategy Call.",
+      "sanity_id": null
+    },
+    {
+      "topic_id": "RAI-062",
+      "author_id": "AUTH-001",
+      "automation_status": "Ready",
+      "slug": "/blog/electrical-contractor-software",
+      "video_prompt": "Data flow (45s): power-out call at night, AI triages, creates job in the electrician's software, on-call tech notified. CTA: Book a Strategy Call.",
+      "sanity_id": null
+    },
+    {
+      "topic_id": "RAI-063",
+      "author_id": "AUTH-001",
+      "automation_status": "Ready",
+      "slug": "/blog/plumbing-crm",
+      "video_prompt": "Data flow (45s): leak call after hours, AI captures details, creates customer + job in the plumbing CRM. CTA: Book a Strategy Call.",
       "sanity_id": null
     }
   ],
