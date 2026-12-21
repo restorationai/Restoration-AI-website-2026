@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "1.0",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-21",
     "description": "Content strategy manifest for restorationai.io — three linked tables: topical map (SEO strategy), production pipeline (workflow), and author vault (EEAT).",
     "id_prefixes": {
       "topic": "RAI-###  (Topical Map primary key)",
@@ -1702,7 +1702,8 @@
     {
       "topic_id": "RAI-061",
       "author_id": "AUTH-001",
-      "automation_status": "Ready",
+      "automation_status": "Published",
+      "publishedAt": "2026-12-21",
       "slug": "/blog/plumbing-marketing",
       "video_prompt": "Burst pipe (45s): homeowner searches, calls the plumber, AI answers and dispatches the on-call tech. CTA: Book a Strategy Call.",
       "sanity_id": null
