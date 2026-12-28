@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "1.0",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-28",
     "description": "Content strategy manifest for restorationai.io — three linked tables: topical map (SEO strategy), production pipeline (workflow), and author vault (EEAT).",
     "id_prefixes": {
       "topic": "RAI-###  (Topical Map primary key)",
@@ -1165,6 +1165,82 @@
       "keyword_difficulty": 8,
       "cpc": 105.15,
       "data_source": "dataforseo"
+    },
+    {
+      "topic_id": "RAI-064",
+      "primary_keyword": "electrician marketing",
+      "unique_take": "Electricians spend on ads and SEO to make the phone ring, but the marketing number that matters is booked jobs per call, and after-hours outage calls are where most of that spend leaks out.",
+      "target_audience": "Restoration Business Owners",
+      "intent": "Commercial Investigation",
+      "h2_questions": [
+        "What is the best marketing for electricians?",
+        "How do electricians get more customers online?",
+        "How much should an electrician spend on marketing?",
+        "Do Google Local Services Ads work for electricians?",
+        "How do you stop losing electrical leads after hours?"
+      ],
+      "parent_pillar_id": "RAI-015",
+      "search_volume": 170,
+      "keyword_difficulty": 5,
+      "cpc": 46.42,
+      "data_source": "dataforseo"
+    },
+    {
+      "topic_id": "RAI-065",
+      "primary_keyword": "electrician crm",
+      "unique_take": "An electrician CRM only tracks the customers who reach you, so the first job of any CRM setup is making sure every call, including the 2 a.m. outage call, becomes a record.",
+      "target_audience": "Restoration Business Owners",
+      "intent": "Commercial Investigation",
+      "h2_questions": [
+        "What is an electrician CRM?",
+        "What features should an electrician CRM have?",
+        "How much does an electrician CRM cost?",
+        "What is the best CRM for a small electrical business?",
+        "How does an AI receptionist feed an electrician CRM?"
+      ],
+      "parent_pillar_id": "RAI-001",
+      "search_volume": 90,
+      "keyword_difficulty": 0,
+      "cpc": 149.92,
+      "data_source": "dataforseo"
+    },
+    {
+      "topic_id": "RAI-066",
+      "primary_keyword": "electrician leads",
+      "unique_take": "Buying electrician leads is easy; the contractors who profit are the ones who answer them in under a minute, because shared leads go to whoever picks up first.",
+      "target_audience": "Restoration Business Owners",
+      "intent": "Commercial Investigation",
+      "h2_questions": [
+        "How do electricians get leads?",
+        "Are paid electrician leads worth it?",
+        "How much do electrician leads cost?",
+        "What is the fastest way to respond to electrical leads?",
+        "How do you turn more electrician leads into booked jobs?"
+      ],
+      "parent_pillar_id": "RAI-015",
+      "search_volume": 90,
+      "keyword_difficulty": 0,
+      "cpc": 49.96,
+      "data_source": "dataforseo"
+    },
+    {
+      "topic_id": "RAI-067",
+      "primary_keyword": "plumbing scheduling software",
+      "unique_take": "Plumbing scheduling software fills the calendar you already have, but emergency calls that arrive after hours never reach the schedule unless something answers and books them in real time.",
+      "target_audience": "Restoration Business Owners",
+      "intent": "Commercial Investigation",
+      "h2_questions": [
+        "What is plumbing scheduling software?",
+        "What features should plumbing scheduling software have?",
+        "How much does plumbing scheduling software cost?",
+        "Can plumbing scheduling software book emergency calls automatically?",
+        "How does an AI receptionist connect to plumbing scheduling software?"
+      ],
+      "parent_pillar_id": "RAI-001",
+      "search_volume": 140,
+      "keyword_difficulty": 34,
+      "cpc": 66.3,
+      "data_source": "dataforseo"
     }
   ],
   "production_pipeline": [
@@ -1720,9 +1796,42 @@
     {
       "topic_id": "RAI-063",
       "author_id": "AUTH-001",
-      "automation_status": "Ready",
+      "automation_status": "Published",
       "slug": "/blog/plumbing-crm",
       "video_prompt": "Data flow (45s): leak call after hours, AI captures details, creates customer + job in the plumbing CRM. CTA: Book a Strategy Call.",
+      "sanity_id": null,
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "topic_id": "RAI-064",
+      "author_id": "AUTH-001",
+      "automation_status": "Ready",
+      "slug": "/blog/electrician-marketing",
+      "video_prompt": "Funnel (45s): homeowner searches for an electrician, ad click, call at 9pm answered by AI, job booked. CTA: Book a Strategy Call.",
+      "sanity_id": null
+    },
+    {
+      "topic_id": "RAI-065",
+      "author_id": "AUTH-001",
+      "automation_status": "Ready",
+      "slug": "/blog/electrician-crm",
+      "video_prompt": "Data flow (45s): breaker-trip call at night, AI captures details, creates customer + job in the electrician CRM. CTA: Book a Strategy Call.",
+      "sanity_id": null
+    },
+    {
+      "topic_id": "RAI-066",
+      "author_id": "AUTH-001",
+      "automation_status": "Ready",
+      "slug": "/blog/electrician-leads",
+      "video_prompt": "Race (45s): one shared electrical lead sent to 3 contractors, AI answers in seconds and books it. CTA: Book a Strategy Call.",
+      "sanity_id": null
+    },
+    {
+      "topic_id": "RAI-067",
+      "author_id": "AUTH-001",
+      "automation_status": "Ready",
+      "slug": "/blog/plumbing-scheduling-software",
+      "video_prompt": "Calendar (45s): burst pipe call at 11pm, AI books the on-call plumber straight into the schedule. CTA: Book a Strategy Call.",
       "sanity_id": null
     }
   ],
